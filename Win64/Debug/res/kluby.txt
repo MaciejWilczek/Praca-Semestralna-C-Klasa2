@@ -1,0 +1,150 @@
+Arsenal
+Aston Villa
+Barnsley
+Birmingham City
+Blackburn Rovers
+Blackpool
+Bolton Wanderers
+Bournemouth
+Brentford
+Brighton & Hove Albion
+Burnley
+Cardiff City
+Chelsea
+Charlton Athletic
+Coventry City
+Crystal Palace
+Derby County
+Everton
+Fulham
+Huddersfield Town
+Ipswich Town
+Leeds United
+Leicester City
+Liverpool
+Manchester City
+Manchester United
+Middlesbrough
+Newcastle United
+Nottingham Forest
+Norwich City
+Portsmouth
+Preston North End
+Queens Park Rangers
+Reading
+Sheffield Wednesday
+Southampton
+Stoke City
+Sunderland
+Swansea City
+Tottenham Hotspur
+Watford
+West Bromwich Albion
+West Ham United
+Wigan Athletic
+Wolverhampton Wanderers
+Hull City
+Luton Town
+Deportivo Alavés
+Albacete Balompié
+CD Alcoyano
+AD Almería
+UD Almería
+Arenas Club de Getxo
+Athletic Bilbao
+Atlético Madrid
+Atlético Tetuán
+FC Barcelona
+Real Betis
+Burgos CF
+Cádiz CF
+Celta Vigo
+Sevilla FC
+Valencia CF
+Real Madrid
+Villarreal CF
+Getafe CF
+Granada CF
+Levante UD
+Rayo Vallecano
+Real Sociedad
+Real Valladolid
+Real Zaragoza
+UD Las Palmas
+Osasuna
+Elche CF
+Mallorca
+Espanyol
+Girona FC
+Eibar
+Huesca
+Leganés
+Málaga CF
+Racing Santander
+Sporting Gijón
+Tenerife
+Alcorcón
+Cultural Leonesa
+Córdoba CF
+Deportivo La Coruña
+Hércules CF
+Lorca FC
+Las Palmas
+Athletic Club
+Barcelona
+Betis
+Celta
+Sevilla
+Valencia
+Real
+Juventus FC
+AC Milan
+Inter Milan
+Torino FC
+Bologna FC 1909
+Cagliari Calcio
+Casale FBC
+ACF Fiorentina
+Genoa CFC
+SS Lazio
+AS Roma
+SSC Napoli
+USD Novese
+FC Pro Vercelli 1892
+Torino
+Cracovia
+GKS Katowice
+Górnik Zabrze
+Jagiellonia Białystok
+Korona Kielce
+Lech Poznań
+Lechia Gdańsk
+Legia Warsaw
+Piast Gliwice
+Pogoń Szczecin
+Śląsk Wrocław
+Wisła Kraków
+Wisła Płock
+Zagłębie Lubin
+Radomiak Radom
+Stal Mielec
+Bayern Munich
+Paris Saint-Germain
+Ajax
+Celtic FC
+FC Porto
+Arsenal
+Aston Villa
+Barnsley
+Birmingham City
+Blackburn Rovers
+Blackpool
+Bolton Wanderers
+Bournemouth
+Brentford
+Brighton & Hove Albion
+Burnley
+Cardiff City
+Chelsea
+Charlton Athletic
+Coventry City

@@ -1,0 +1,8 @@
+./.vscode
+./Win32
+./Win64
+./workspace.code-workspace
+__history/
+__recovery/
+*.~
+*~

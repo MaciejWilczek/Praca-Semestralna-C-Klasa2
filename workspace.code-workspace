@@ -1,0 +1,20 @@
+{
+	"folders": [],
+	"settings": {
+		"files.associations": {
+			"*.embeddedhtml": "html",
+			"memory_resource": "cpp",
+			"type_traits": "cpp",
+			"string": "cpp",
+			"ostream": "cpp",
+			"algorithm": "cpp",
+			"array": "cpp",
+			"limits": "cpp",
+			"deque": "cpp",
+			"vector": "cpp",
+			"string_view": "cpp",
+			"initializer_list": "cpp",
+			"utility": "cpp"
+		}
+	}
+}
